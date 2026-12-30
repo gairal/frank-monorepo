@@ -25,7 +25,7 @@
       "name": "@frank/web",
       "version": "6.0.0",
       "dependencies": {
-        "@beyonk/gdpr-cookie-consent-banner": "^16.0.3",
+        "@beyonk/gdpr-cookie-consent-banner": "^16.0.5",
         "date-fns": "^4.4.0",
         "svelte": "^5.63.1",
       },
@@ -238,7 +238,7 @@
 
     "@bcoe/v8-coverage": ["@bcoe/v8-coverage@1.0.2", "", {}, "sha512-6zABk/ECA/QYSCQ1NGiVwwbQerUCZ+TQbp64Q3AgmfNvurHH0j8TtXa1qbShXA6qqkpAj4V5W8pP6mLe1mcMqA=="],
 
-    "@beyonk/gdpr-cookie-consent-banner": ["@beyonk/gdpr-cookie-consent-banner@16.0.3", "", { "dependencies": { "js-cookie": "^3.0.5", "uid": "1" } }, "sha512-u58IVQQyC5rJRpwMMoTU5PHD4FbUTSFF5lEnuKDFHKcprD54ffeJyTDCSW6xuzg012AcjxJlFmnaLK+uUK/yMw=="],
+    "@beyonk/gdpr-cookie-consent-banner": ["@beyonk/gdpr-cookie-consent-banner@16.0.5", "", { "dependencies": { "js-cookie": "^3.0.8", "uid": "1" } }, "sha512-k7p8RB11ncJv60T+kvOXDxdroIkwMh7zNhPgWPaGnonpbOIWmNNrld7l8SZ7LK/qobvOnP9iKle8aOl3S0Pgdw=="],
 
     "@biomejs/biome": ["@biomejs/biome@2.6.12", "", { "optionalDependencies": { "@biomejs/cli-android-arm64": "2.6.12", "@biomejs/cli-android-x64": "2.6.12", "@biomejs/cli-darwin-arm64": "2.6.12", "@biomejs/cli-darwin-x64": "2.6.12", "@biomejs/cli-linux-arm64": "2.6.12", "@biomejs/cli-linux-arm64-musl": "2.6.12", "@biomejs/cli-linux-x64": "2.6.12", "@biomejs/cli-linux-x64-musl": "2.6.12", "@biomejs/cli-win32-arm64": "2.6.12", "@biomejs/cli-win32-x64": "2.6.12" }, "bin": { "biome": "bin/biome" } }, "sha512-gOBoblH1yDwGDBlg0uk8lc+Gwynfcj38FzUljRRR+6bG8m+ehK+FjRf3NbrcwRR90v3/4lBs09/Whmfzx+viRA=="],
 
