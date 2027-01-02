@@ -2,8 +2,8 @@
   "author": "@gairal",
   "devDependencies": {
     "@biomejs/biome": "^2.6.12",
-    "@commitlint/cli": "^21.3.0",
-    "@commitlint/config-conventional": "^21.3.0",
+    "@commitlint/cli": "^21.4.0",
+    "@commitlint/config-conventional": "^21.4.0",
     "@types/bun": "^1.5.0",
     "@vitest/coverage-v8": "^5.1.2",
     "fallow": "^4.3.0",
